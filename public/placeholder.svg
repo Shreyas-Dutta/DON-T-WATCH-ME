@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617" />
+      <stop offset="1" stop-color="#4b5563" />
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="url(#bg)" />
+  <!-- Closed eye -->
+  <g transform="translate(12 40)" stroke="#e5e7eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Eye outline -->
+    <path d="M0 20C8 8 18 2 30 2s22 6 30 18c-8 12-18 18-30 18S8 32 0 20Z" />
+    <!-- Lash (closed lid) -->
+    <path d="M4 26c6 4 14 6 26 6s20-2 26-6" />
+    <!-- Crossed line for 'don't watch' -->
+    <path d="M-2 -2l64 44" />
+  </g>
+</svg>
